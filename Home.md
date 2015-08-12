@@ -1,1 +1,1 @@
-Welcome to the hex2d-rs wiki!
+[Examples](https://github.com/dpc/hex2d-rs/wiki/Examples)
